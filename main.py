@@ -1,4 +1,8 @@
-"""Write the houseplant's one-line annual performance review."""
+"""Write the houseplant's one-line annual performance review.
+
+The plant rates its owner, puts them on a 90-day improvement plan, and
+objects to the replacement succulent being introduced as "the new hire."
+"""
 
 import os
 
